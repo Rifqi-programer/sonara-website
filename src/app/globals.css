@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pearl: #f9f9fb;
+  --obsidian: #09090b;
+  --anodized: #0d0d0f;
+  --graphite: #52525b;
+  --steel: #71717a;
+  --crimson: #dc2626;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #f9f9fb;
+  color: var(--obsidian);
+  overflow-x: clip;
+  overscroll-behavior-y: none;
+}
+
+body {
+  background-color: #f9f9fb;
+  color: var(--obsidian);
+  font-family: var(--font-plus-jakarta), system-ui, sans-serif;
+  overflow-x: clip;
+  overscroll-behavior-y: none;
+}
+
+::selection {
+  background-color: #09090b;
+  color: #ffffff;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
