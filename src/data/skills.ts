@@ -5,6 +5,6 @@
 export const portfolioIdentity = {
   monogram: "RIFQI.DEV",
   fullName: "RIFQI.DEV",
-  githubUrl: "https://github.com/Rifqi-programer",
-  githubLabel: "github.com/Rifqi-programer",
+  githubUrl: "https://github.com/rifqii-dev",
+  githubLabel: "github.com/rifqii-dev",
 } as const;

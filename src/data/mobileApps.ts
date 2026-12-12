@@ -23,7 +23,7 @@ export const mobileApps: MobileAppEntry[] = [
     tagline:
       "Pemutar musik Android native dengan tema OLED Liquid Glass dan lirik tersinkron.",
     iconSrc: "/apps/sonara-icon.png",
-    repoUrl: "https://github.com/Rifqi-programer",
+    repoUrl: "https://github.com/rifqii-dev",
   },
 ];
 
